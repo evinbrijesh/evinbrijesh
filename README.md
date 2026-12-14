@@ -21,17 +21,3 @@
 <img src="assets/clubs.webp" alt="Clubs: Vice Chair, IEEE Computer Society MACE; Program Committee, GDGoC MACE; CSE Department Head, Takshak 25" width="100%">
 
 <img src="assets/stack.webp" alt="Toolchain: LangGraph, MCP, PyTorch, Python, FastAPI, Docker, Arch Linux" width="100%">
-
-<!-- you read the source. good instinct. 666c61677b7930755f723334645f7468335f7330757263337d -->
-<details>
-<summary><code>$ sudo cat flag.txt</code></summary>
-
-```console
-[sudo] password for visitor: ********
-cat: flag.txt: Permission denied
-
-hint: what you see is rendered. what I wrote is not.
-```
-
-Found it? [Open an issue](https://github.com/evinbrijesh/evinbrijesh/issues/new?title=I%20found%20the%20flag) and tell me how.
-</details>
